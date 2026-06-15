@@ -24,7 +24,7 @@
   "author": "Kazi Musharraf",
   "license": "MIT",
   "dependencies": {
-    "vue": "^3.4.21"
+    "vue": "^3.5.38"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
